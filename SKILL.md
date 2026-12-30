@@ -1,7 +1,7 @@
 ---
 name: avto-candidate-assessor
 description: "Сопоставить подтверждённые навыки кандидатов с рабочими задачами вакансии."
-license: "AutoStudio.io | AS45-EFFDCE96B5B8C14EE367 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-EFFDCE96B5B8C14EE367 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Эксперт по оценке соискателей
 Сопоставить подтверждённые навыки кандидатов с рабочими задачами вакансии.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-EFFDCE96B5B8C14EE367 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-EFFDCE96B5B8C14EE367 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

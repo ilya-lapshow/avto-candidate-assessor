@@ -1,7 +1,7 @@
 {
   "id": "AS45-EFFDCE96B5B8C14EE367",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Эксперт по оценке соискателей",
   "agent": "avto-candidate-assessor",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "4926eb96880546f06e05e80070f2d0fbc327c339d2b0407ec8f90205364a2a16"
+  "licensee": "public",
+  "terms_sha256": "1f005724c81bed11eee4a969747500788b3e766fc51d38730fef472620821322",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
